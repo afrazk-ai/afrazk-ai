@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 W, H = 860, 300
 PITCH, TOP = 14.2, 112          # spacing of the days, and the y of the first row
 GROUND, SC = 276, 1.15          # the thread the robot walks on, and the robot's scale
-LOOP, WALK, FALL = 46, 40, 0.7  # seconds: one loop, the walk across, a light's fall into the lantern
+LOOP, WALK, FALL = 32, 28, 0.55  # seconds: one loop, the walk across, a light's fall into the lantern
 LEVEL = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
 RADIUS = [0, 2.7, 3.4, 4.2, 5.0]
 GLOW = [0, 0.62, 0.78, 0.9, 1]
@@ -111,8 +111,8 @@ def draw(weeks):
     .wk {{ fill: #fff8ea; animation: take {LOOP}s linear var(--d) infinite; }}
     .sp {{ fill: {MINT}; opacity: 0; animation: fall {LOOP}s ease-in var(--d) infinite; }}
     .walk {{ animation: walk {LOOP}s linear infinite, show {LOOP}s linear infinite; }}
-    .hop {{ animation: hop .42s ease-in-out infinite alternate; }}
-    .step {{ animation: step .42s ease-in-out infinite alternate; }}
+    .hop {{ animation: hop .36s ease-in-out infinite alternate; }}
+    .step {{ animation: step .36s ease-in-out infinite alternate; }}
     .full {{ animation: full {LOOP}s linear infinite; }}
     .eye {{ transform-box: fill-box; transform-origin: center; animation: blink 5s linear infinite; }}
     @keyframes draw {{ from {{ stroke-dasharray: 1.02 1.02; stroke-dashoffset: 1.02; opacity: 0; }} 3% {{ opacity: 1; }} to {{ stroke-dasharray: 1.02 1.02; stroke-dashoffset: 0; }} }}
@@ -159,7 +159,7 @@ def draw(weeks):
 
     <g transform="translate({x0 + span - 19 * SC:.1f} {GROUND - 32.5 * SC:.1f})"><g class="walk"><g transform="scale({SC})"><g class="hop">
       <g class="step" style="transform-origin:-5px 24px"><path stroke="{SILK}" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6"/><rect x="-7" y="28.5" width="6" height="4" rx="1.6" fill="{SILK}"/></g>
-      <g class="step" style="transform-origin:5px 24px;animation-delay:-.42s"><path stroke="{SILK}" stroke-width="2.2" stroke-linecap="round" d="M5 24v6"/><rect x="3" y="28.5" width="6" height="4" rx="1.6" fill="{SILK}"/></g>
+      <g class="step" style="transform-origin:5px 24px;animation-delay:-.36s"><path stroke="{SILK}" stroke-width="2.2" stroke-linecap="round" d="M5 24v6"/><rect x="3" y="28.5" width="6" height="4" rx="1.6" fill="{SILK}"/></g>
       <path stroke="{SILK}" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
       <path stroke="{SILK}" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-16 19"/>
       <circle cx="0" cy="-26.4" r="2.8" fill="{RED}"/>

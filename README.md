@@ -15,7 +15,7 @@ class AfrazKhan:
 <h3 align="center">what I build</h3>
 
 <p align="center">
-  <img src="./assets/agents.svg" width="100%" alt="What I build, shown as four small robots hanging from a thread. Competitor research: LangGraph agents that track and summarise what competitors ship. SEO analysis: LLM pipelines that audit pages and surface ranking gaps. Brand-voice content: generation workflows that stay on brand voice. Marketing ideas: agents that turn a brief into campaign and content ideas." />
+  <img src="./assets/agents.svg" width="100%" alt="What I build, shown as five small robots hanging from a thread. Competitor research: LangGraph agents that track and summarise what competitors ship. SEO analysis: LLM pipelines that audit pages and surface ranking gaps. Brand-voice content: generation workflows that stay on brand voice. Marketing ideas: agents that turn a brief into campaign and content ideas. Super Rank: rank auditor for ecommerce." />
 </p>
 
 <h3 align="center">toolbox</h3>

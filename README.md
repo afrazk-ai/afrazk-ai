@@ -14,14 +14,8 @@
   <img src="./assets/stack.svg" width="100%" alt="Toolbox: Python, LangGraph, LangChain, LlamaIndex, MCP, OpenAI, Claude, Gemini, pgvector, Pinecone, Chroma, FAISS, Langfuse, LangSmith, MLflow, PyTorch, TensorFlow, scikit-learn, Keras, XGBoost, Hugging Face, pandas, NumPy, FastAPI, Pydantic, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Bedrock, SageMaker, GCP, Vertex AI, Oracle, GitHub Actions, Linux, Git" />
 </p>
 
-<h3 align="center">commits, eaten</h3>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afrazk-ai/afrazk-ai/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/afrazk-ai/afrazk-ai/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man eating through the contribution graph" src="https://raw.githubusercontent.com/afrazk-ai/afrazk-ai/output/pacman-contribution-graph.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/afrazk-ai/afrazk-ai/output/contributions.svg" width="100%" alt="Commits, collected: a year of contributions drawn as a field of lights, with a small red robot walking underneath and gathering them in a lantern." />
 </p>
 
 <p align="center">

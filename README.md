@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/web.svg" width="100%" alt="Afraz Khan, written in spider silk beside a dew-covered web with a small red spider. Senior AI Engineer at Wispa Digital. Agents for competitor research, SEO analysis and on-brand content." />
+  <img src="./assets/web.svg" width="100%" alt="Afraz Khan, written in silk thread beside a dew-covered web with a small red robot hanging from it. Senior AI Engineer at Wispa Digital. Agents for competitor research, SEO analysis and on-brand content." />
 </p>
 
 ```python

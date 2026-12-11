@@ -2,15 +2,9 @@
   <img src="./assets/banner.svg" width="100%" alt="Afraz Khan, written as a single thread of light beside a small red robot floating at the centre of orbit rings, with five coloured lights circling it. Senior AI Engineer at Wispa Digital. Agents for competitor research, SEO analysis and on-brand content." />
 </p>
 
-```python
-class AfrazKhan:
-    role   = "Senior AI Engineer @ Wispa Digital"
-    builds = ["competitor research agents", "SEO analysis pipelines",
-              "brand-voice content workflows", "marketing idea generators"]
-    stack  = ["LangGraph", "LangChain", "OpenAI", "pgvector", "Langfuse"]
-    ships  = "AI features into production apps"
-    based  = "Islamabad, PK"
-```
+<p align="center">
+  <img src="./assets/blueprint.svg" width="100%" alt="Blueprint of a small red robot with callouts. Based: Islamabad, PK. Role: Senior AI Engineer at Wispa Digital. Stack: LangGraph, LangChain, OpenAI, pgvector, Langfuse. Builds: competitor research agents, SEO analysis pipelines, brand-voice content workflows, marketing idea generators. Ships: AI features into production apps." />
+</p>
 
 <p align="center">
   <img src="./assets/agents.svg" width="100%" alt="What I build, written in script above five small robots hanging from a thread. Competitor research: LangGraph agents that track and summarise what competitors ship. SEO analysis: LLM pipelines that audit pages and surface ranking gaps. Brand-voice content: generation workflows that stay on brand voice. Marketing ideas: agents that turn a brief into campaign and content ideas. Super Rank: rank auditor for ecommerce." />

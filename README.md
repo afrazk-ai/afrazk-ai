@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal: Afraz Khan, Senior AI Engineer at Wispa Digital. Focus: agents, competitor research, SEO, brand-aware content" />
+  <img src="./assets/web.svg" width="100%" alt="Afraz Khan, written in spider silk beside a dew-covered web with a small red spider. Senior AI Engineer at Wispa Digital. Agents for competitor research, SEO analysis and on-brand content." />
 </p>
 
 ```python
@@ -15,7 +15,7 @@ class AfrazKhan:
 <h3 align="center">toolbox</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,mongodb,pytorch,aws,docker,githubactions,git,linux&perline=11" alt="Python, FastAPI, PostgreSQL, Redis, MongoDB, PyTorch, AWS, Docker, GitHub Actions, Git, Linux" />
+  <img src="./assets/stack.svg" width="100%" alt="Stack: Python, LangGraph, LangChain, OpenAI, pgvector, Langfuse, PyTorch, TensorFlow, scikit-learn, FastAPI, Docker, GitHub Actions, AWS, GCP, Oracle, PostgreSQL, Redis, MongoDB, Linux, Git" />
 </p>
 
 <h3 align="center">commits, eaten</h3>

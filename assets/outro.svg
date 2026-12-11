@@ -1,18 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="216" viewBox="0 0 860 216" role="img" aria-labelledby="t">
-  <title id="t">Five small robots stand in a row and wave as the sun comes up behind them, then close their eyes and power down.</title>
+  <title id="t">Five small robots stand in a row, waving, as the sun comes up behind them.</title>
   <style>
-    .hello { animation: hello 32s ease-in-out infinite; }
-    .nod { animation: nod 32s ease-in-out infinite; }
-    .lamp { animation: lamp 32s ease-in-out infinite; }
-    .lids { transform-box: fill-box; transform-origin: center; animation: lids 32s ease-in-out infinite; }
+    .hello { animation: hello 2s ease-in-out infinite; }
     .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s linear infinite; }
     .sun { animation: sun 32s ease-in-out infinite; }
     .day { animation: day 32s ease-in-out infinite; }
     .stars { animation: stars 32s ease-in-out infinite; }
-    @keyframes hello { 0% { transform: rotate(0deg); } 6% { transform: rotate(0deg); } 8.5% { transform: rotate(-118deg); } 9.75% { transform: rotate(-134deg); } 11% { transform: rotate(-102deg); } 12.25% { transform: rotate(-134deg); } 13.5% { transform: rotate(-102deg); } 14.75% { transform: rotate(-134deg); } 16% { transform: rotate(-102deg); } 17.25% { transform: rotate(-134deg); } 18.5% { transform: rotate(-102deg); } 19.75% { transform: rotate(-134deg); } 21% { transform: rotate(-102deg); } 22.25% { transform: rotate(-134deg); } 23.5% { transform: rotate(-102deg); } 24.6% { transform: rotate(-118deg); } 27% { transform: rotate(0deg); } 100% { transform: rotate(0deg); } }
-    @keyframes nod { 0%, 31% { transform: none; } 34%, 85% { transform: translateY(2.2px); } 88%, 100% { transform: none; } }
-    @keyframes lamp { 0%, 31% { opacity: 1; } 34%, 85% { opacity: .22; } 88%, 100% { opacity: 1; } }
-    @keyframes lids { 0%, 31% { transform: scaleY(1); } 32.5%, 86% { transform: scaleY(.12); } 87.5%, 100% { transform: scaleY(1); } }
+    @keyframes hello { 0% { transform: rotate(0deg); } 14% { transform: rotate(-132deg); } 28% { transform: rotate(-102deg); } 42% { transform: rotate(-132deg); } 56% { transform: rotate(-102deg); } 72% { transform: rotate(0deg); } 100% { transform: rotate(0deg); } }
     @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
     @keyframes sun { 0%, 25% { transform: translateY(62px); } 45%, 78% { transform: none; } 94%, 100% { transform: translateY(62px); } }
     @keyframes day { 0%, 25% { opacity: 0; } 45%, 78% { opacity: 1; } 94%, 100% { opacity: 0; } }
@@ -111,100 +105,90 @@
         
         <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
         <path stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-17 18"/>
-        <path class="hello" style="transform-origin:11px 10px;animation-delay:4.0s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
+        <path class="hello" style="transform-origin:11px 10px;animation-delay:1.00s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
         <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
         <rect x="-11" y="6" width="22" height="18" rx="5" fill="#ff6f9f"/>
         <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
         <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
         <g fill="none" stroke="#f6efe2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="-1" cy="14" r="2.6"/><path d="M1 16L3.6 18.6"/></g>
-        <g class="nod" style="animation-delay:4.0s">
-          <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
-          <circle class="lamp" style="animation-delay:4.0s" cx="0" cy="-26.4" r="2.8" fill="#ff6f9f"/>
-          <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
-          <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#ff6f9f"/>
-          <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
-          <g class="lids" style="animation-delay:4.0s"><g class="eye" style="animation-delay:0.0s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g></g>
-        </g>
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+        <circle cx="0" cy="-26.4" r="2.8" fill="#ff6f9f"/>
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#ff6f9f"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" style="animation-delay:0.0s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
       </g>
       <g transform="translate(252 129.8) scale(1.3)">
         <ellipse cx="0" cy="33" rx="14" ry="2.2" fill="#0a0c26" opacity=".55"/>
         
         <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
         <path stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-17 18"/>
-        <path class="hello" style="transform-origin:11px 10px;animation-delay:3.0s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
+        <path class="hello" style="transform-origin:11px 10px;animation-delay:0.75s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
         <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
         <rect x="-11" y="6" width="22" height="18" rx="5" fill="#ffb35c"/>
         <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
         <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
         <g fill="none" stroke="#f6efe2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="1.8" d="M-3.5 18.5V16M0 18.5V14M3.5 18.5V11.8"/></g>
-        <g class="nod" style="animation-delay:3.0s">
-          <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
-          <circle class="lamp" style="animation-delay:3.0s" cx="0" cy="-26.4" r="2.8" fill="#ffb35c"/>
-          <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
-          <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#ffb35c"/>
-          <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
-          <g class="lids" style="animation-delay:3.0s"><g class="eye" style="animation-delay:1.3s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g></g>
-        </g>
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+        <circle cx="0" cy="-26.4" r="2.8" fill="#ffb35c"/>
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#ffb35c"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" style="animation-delay:1.3s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
       </g>
       <g transform="translate(386 129.8) scale(1.3)">
         <ellipse cx="0" cy="33" rx="14" ry="2.2" fill="#0a0c26" opacity=".55"/>
         
         <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
         <path stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-17 18"/>
-        <path class="hello" style="transform-origin:11px 10px;animation-delay:2.0s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
+        <path class="hello" style="transform-origin:11px 10px;animation-delay:0.50s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
         <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
         <rect x="-11" y="6" width="22" height="18" rx="5" fill="#a08bff"/>
         <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
         <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
         <g fill="none" stroke="#f6efe2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.5 11.8h9v5h-5l-2 2v-2h-2z"/></g>
-        <g class="nod" style="animation-delay:2.0s">
-          <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
-          <circle class="lamp" style="animation-delay:2.0s" cx="0" cy="-26.4" r="2.8" fill="#a08bff"/>
-          <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
-          <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#a08bff"/>
-          <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
-          <g class="lids" style="animation-delay:2.0s"><g class="eye" style="animation-delay:2.6s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g></g>
-        </g>
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+        <circle cx="0" cy="-26.4" r="2.8" fill="#a08bff"/>
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#a08bff"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" style="animation-delay:2.6s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
       </g>
       <g transform="translate(520 129.8) scale(1.3)">
         <ellipse cx="0" cy="33" rx="14" ry="2.2" fill="#0a0c26" opacity=".55"/>
         
         <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
         <path stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-17 18"/>
-        <path class="hello" style="transform-origin:11px 10px;animation-delay:1.0s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
+        <path class="hello" style="transform-origin:11px 10px;animation-delay:0.25s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
         <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
         <rect x="-11" y="6" width="22" height="18" rx="5" fill="#5fe0c0"/>
         <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
         <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
         <g fill="none" stroke="#f6efe2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path fill="#f6efe2" stroke="none" d="M0 10.9L1.3 13.7L4.1 15L1.3 16.3L0 19.1L-1.3 16.3L-4.1 15L-1.3 13.7Z"/></g>
-        <g class="nod" style="animation-delay:1.0s">
-          <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
-          <circle class="lamp" style="animation-delay:1.0s" cx="0" cy="-26.4" r="2.8" fill="#5fe0c0"/>
-          <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
-          <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#5fe0c0"/>
-          <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
-          <g class="lids" style="animation-delay:1.0s"><g class="eye" style="animation-delay:3.9s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g></g>
-        </g>
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+        <circle cx="0" cy="-26.4" r="2.8" fill="#5fe0c0"/>
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#5fe0c0"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" style="animation-delay:3.9s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
       </g>
       <g transform="translate(654 129.8) scale(1.3)">
         <ellipse cx="0" cy="33" rx="14" ry="2.2" fill="#0a0c26" opacity=".55"/>
         <path fill="#3f8fe0" d="M-10 8L10 8L16.5 27Q11 24.5 5.5 27.5Q0 25 -5.5 27.5Q-11 24.5 -16.5 27Z"/>
         <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
         <path stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M-11 10L-17 18"/>
-        <path class="hello" style="transform-origin:11px 10px;animation-delay:0.0s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
+        <path class="hello" style="transform-origin:11px 10px;animation-delay:0.00s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round" d="M11 10L17 18"/>
         <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
         <rect x="-11" y="6" width="22" height="18" rx="5" fill="#6cc5ff"/>
         <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
         <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
         <g fill="none" stroke="#f6efe2" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.2 18.3L-4.8 12.6L-1.9 15L0 11.6L1.9 15L4.8 12.6L4.2 18.3Z"/></g>
-        <g class="nod" style="animation-delay:0.0s">
-          <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
-          <circle class="lamp" style="animation-delay:0.0s" cx="0" cy="-26.4" r="2.8" fill="#6cc5ff"/>
-          <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
-          <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#6cc5ff"/>
-          <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
-          <g class="lids" style="animation-delay:0.0s"><g class="eye" style="animation-delay:5.2s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g></g>
-        </g>
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+        <circle cx="0" cy="-26.4" r="2.8" fill="#6cc5ff"/>
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#6cc5ff"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" style="animation-delay:5.2s" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
       </g>
     </g>
   </g>

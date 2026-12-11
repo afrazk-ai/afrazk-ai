@@ -19,5 +19,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/outro.svg" width="100%" alt="Five small robots stand in a row and wave as the sun comes up behind them, then close their eyes and power down." />
+  <img src="./assets/outro.svg" width="100%" alt="Five small robots stand in a row, waving, as the sun comes up behind them." />
 </p>

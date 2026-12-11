@@ -15,7 +15,7 @@ class AfrazKhan:
 <h3 align="center">toolbox</h3>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Stack: Python, LangGraph, LangChain, OpenAI, pgvector, Langfuse, PyTorch, TensorFlow, scikit-learn, FastAPI, Docker, GitHub Actions, AWS, GCP, Oracle, PostgreSQL, Redis, MongoDB, Linux, Git" />
+  <img src="./assets/stack.svg" width="100%" alt="Stack: Python, LangGraph, LangChain, LlamaIndex, MCP, OpenAI, Claude, Gemini, pgvector, Pinecone, Chroma, FAISS, Langfuse, LangSmith, MLflow, PyTorch, TensorFlow, scikit-learn, Keras, XGBoost, Hugging Face, pandas, NumPy, FastAPI, Pydantic, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Bedrock, SageMaker, GCP, Vertex AI, Oracle, GitHub Actions, Linux, Git" />
 </p>
 
 <h3 align="center">commits, eaten</h3>

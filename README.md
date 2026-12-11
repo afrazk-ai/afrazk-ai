@@ -12,16 +12,12 @@ class AfrazKhan:
     based  = "Islamabad, PK"
 ```
 
-<h3 align="center">what I build</h3>
-
 <p align="center">
-  <img src="./assets/agents.svg" width="100%" alt="What I build, shown as five small robots hanging from a thread. Competitor research: LangGraph agents that track and summarise what competitors ship. SEO analysis: LLM pipelines that audit pages and surface ranking gaps. Brand-voice content: generation workflows that stay on brand voice. Marketing ideas: agents that turn a brief into campaign and content ideas. Super Rank: rank auditor for ecommerce." />
+  <img src="./assets/agents.svg" width="100%" alt="What I build, written in script above five small robots hanging from a thread. Competitor research: LangGraph agents that track and summarise what competitors ship. SEO analysis: LLM pipelines that audit pages and surface ranking gaps. Brand-voice content: generation workflows that stay on brand voice. Marketing ideas: agents that turn a brief into campaign and content ideas. Super Rank: rank auditor for ecommerce." />
 </p>
 
-<h3 align="center">toolbox</h3>
-
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Stack: Python, LangGraph, LangChain, LlamaIndex, MCP, OpenAI, Claude, Gemini, pgvector, Pinecone, Chroma, FAISS, Langfuse, LangSmith, MLflow, PyTorch, TensorFlow, scikit-learn, Keras, XGBoost, Hugging Face, pandas, NumPy, FastAPI, Pydantic, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Bedrock, SageMaker, GCP, Vertex AI, Oracle, GitHub Actions, Linux, Git" />
+  <img src="./assets/stack.svg" width="100%" alt="Toolbox: Python, LangGraph, LangChain, LlamaIndex, MCP, OpenAI, Claude, Gemini, pgvector, Pinecone, Chroma, FAISS, Langfuse, LangSmith, MLflow, PyTorch, TensorFlow, scikit-learn, Keras, XGBoost, Hugging Face, pandas, NumPy, FastAPI, Pydantic, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, Bedrock, SageMaker, GCP, Vertex AI, Oracle, GitHub Actions, Linux, Git" />
 </p>
 
 <h3 align="center">commits, eaten</h3>

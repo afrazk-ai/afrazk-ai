@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-labelledby="t">
+  <title id="t">Blueprint of a small red robot with callouts. Based: Islamabad, PK. Role: Senior AI Engineer at Wispa Digital. Stack: LangGraph, LangChain, OpenAI, pgvector, Langfuse. Builds: competitor research agents, SEO analysis pipelines, brand-voice content workflows, marketing idea generators. Ships: AI features into production apps.</title>
+  <style>
+    text { font-family: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; font-size: 15px; fill: #dcd6ee; }
+    .key { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; fill: #ffb35c; }
+    .bp { animation: draw .9s ease-out backwards; }
+    .w { animation: draw .45s ease-out backwards; }
+    .fade { animation: appear .6s ease-out backwards; }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop .4s cubic-bezier(.2, 1.6, .4, 1) backwards; }
+    .arm { animation: wave 1.3s ease-in-out 5.7s infinite alternate; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 5s linear 6.7s infinite; }
+    .blip { animation: blip 2.4s ease-in-out 3.0s infinite; }
+    @keyframes draw { from { stroke-dasharray: 1.02 1.02; stroke-dashoffset: 1.02; opacity: 0; } 3% { opacity: 1; } to { stroke-dasharray: 1.02 1.02; stroke-dashoffset: 0; } }
+    @keyframes appear { from { opacity: 0; } }
+    @keyframes pop { from { opacity: 0; transform: scale(.2); } }
+    @keyframes wave { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+    @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+    @keyframes blip { 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11153a"/>
+      <stop offset="1" stop-color="#231a48"/>
+    </linearGradient>
+    <radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="770" cy="360" r="430">
+      <stop offset="0" stop-color="#ffb27a" stop-opacity=".42"/>
+      <stop offset=".3" stop-color="#d9708c" stop-opacity=".23"/>
+      <stop offset=".65" stop-color="#6a428f" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#231a48" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" x="10" y="14">
+      <path d="M20 0H0V20" fill="none" stroke="#f6efe2" stroke-opacity=".17" stroke-width=".7"/>
+    </pattern>
+    <pattern id="grid5" width="100" height="100" patternUnits="userSpaceOnUse" x="30" y="54">
+      <path d="M100 0H0V100" fill="none" stroke="#f6efe2" stroke-opacity=".26" stroke-width=".8"/>
+    </pattern>
+    <radialGradient id="near" gradientUnits="userSpaceOnUse" cx="430" cy="154" r="340">
+      <stop offset=".3" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <mask id="sheet"><rect width="860" height="320" fill="url(#near)"/></mask>
+    <clipPath id="frame"><rect width="860" height="320" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="860" height="320" fill="url(#night)"/>
+    <rect width="860" height="320" fill="url(#dawn)"/>
+    <g class="fade" mask="url(#sheet)">
+      <rect width="860" height="320" fill="url(#grid)"/>
+      <rect width="860" height="320" fill="url(#grid5)"/>
+      <g fill="none" stroke="#f6efe2" stroke-opacity=".3" stroke-width=".8">
+        <path stroke-dasharray="12 4 2 4" d="M430 34V290"/>
+        <path d="M352.0 261.2H508.0"/>
+        <path stroke-opacity=".2" d="M358.0 261.2l-7 8M370.0 261.2l-7 8M382.0 261.2l-7 8M394.0 261.2l-7 8M406.0 261.2l-7 8M418.0 261.2l-7 8M430.0 261.2l-7 8M442.0 261.2l-7 8M454.0 261.2l-7 8M466.0 261.2l-7 8M478.0 261.2l-7 8M490.0 261.2l-7 8M502.0 261.2l-7 8"/>
+      </g>
+    </g>
+
+    <g transform="translate(430 154) scale(3.3)">
+      <g class="fade" style="animation-delay:2.35s"><circle class="blip" cx="0" cy="-26.4" r="2.8" fill="#e5484d"/></g>
+      <g class="fade" style="animation-delay:2.85s">
+        <rect x="-15.6" y="-10.5" width="31.2" height="7" rx="2" fill="#f6efe2"/>
+        <rect x="-13" y="-17" width="26" height="20" rx="6" fill="#e5484d"/>
+        <rect x="-9.5" y="-13.2" width="19" height="12.2" rx="4" fill="#15173a"/>
+        <g class="eye" fill="#fff8ea"><circle cx="-4.4" cy="-7.2" r="2.3"/><circle cx="4.4" cy="-7.2" r="2.3"/></g>
+      </g>
+      <g class="fade" style="animation-delay:5.05s">
+        <rect x="-3" y="2" width="6" height="5" fill="#f6efe2"/>
+        <rect x="-11" y="6" width="22" height="18" rx="5" fill="#e5484d"/>
+      </g>
+      <g class="fade" style="animation-delay:3.35s">
+        <rect x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6" fill="#15173a"/>
+        <path fill="none" stroke="#f6efe2" stroke-width="1.1" d="M-3.2 17.6L0 12.4L3.2 17.6Z"/>
+        <g fill="#f6efe2"><circle cx="-3.2" cy="17.6" r="1.4"/><circle cx="3.2" cy="17.6" r="1.4"/><circle cx="0" cy="12.4" r="1.4"/></g>
+      </g>
+      <g class="fade" style="animation-delay:3.85s" stroke="#f6efe2" stroke-width="2.6" stroke-linecap="round">
+        <path d="M-11 10L-17 18"/>
+        <path class="arm" style="transform-origin:11px 10px" d="M11 10L18 1.5"/>
+      </g>
+      <g class="fade" style="animation-delay:4.35s">
+        <path stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M-5 24v6M5 24v6"/>
+        <rect x="-8" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/><rect x="2" y="28.5" width="6" height="4" rx="1.6" fill="#f6efe2"/>
+      </g>
+      <path class="fade" style="animation-delay:2.35s" stroke="#f6efe2" stroke-width="2.2" stroke-linecap="round" d="M0 -24V-17"/>
+
+      <g fill="none" stroke="#f6efe2" stroke-opacity=".7" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round">
+        <circle class="bp" pathLength="1" style="animation-delay:0.30s" cx="0" cy="-26.4" r="2.8"/>
+        <path class="bp" pathLength="1" style="animation-delay:0.41s" d="M0 -23.6V-17"/>
+        <rect class="bp" pathLength="1" style="animation-delay:0.52s" x="-13" y="-17" width="26" height="20" rx="6"/>
+        <path class="bp" pathLength="1" style="animation-delay:0.63s" d="M-13 -10.5h-2.6v7h2.6M13 -10.5h2.6v7h-2.6"/>
+        <rect class="bp" pathLength="1" style="animation-delay:0.74s" x="-9.5" y="-13.2" width="19" height="12.2" rx="4"/>
+        <path class="bp" pathLength="1" style="animation-delay:0.85s" d="M-3 3v3M3 3v3"/>
+        <rect class="bp" pathLength="1" style="animation-delay:0.96s" x="-11" y="6" width="22" height="18" rx="5"/>
+        <rect class="bp" pathLength="1" style="animation-delay:1.07s" x="-7.2" y="9.4" width="14.4" height="11.4" rx="2.6"/>
+        <path class="bp" pathLength="1" style="animation-delay:1.18s" d="M-11 10L-17 18M11 10L18 1.5"/>
+        <path class="bp" pathLength="1" style="animation-delay:1.29s" d="M-5 24v4.5M5 24v4.5"/>
+        <path class="bp" pathLength="1" style="animation-delay:1.40s" d="M-8 28.5h6v4h-6zM2 28.5h6v4h-6z"/>
+      </g>
+    </g>
+
+    <g fill="none" stroke="#f6efe2" stroke-opacity=".6" stroke-width="1">
+      <path class="w" pathLength="1" style="animation-delay:2.00s" d="M439.2 66.9L477 59H540"/>
+      <path class="w" pathLength="1" style="animation-delay:2.50s" d="M378.5 130.9L351 112H320"/>
+      <path class="w" pathLength="1" style="animation-delay:3.00s" d="M453.8 203.8L500 192H540"/>
+      <path class="w" pathLength="1" style="animation-delay:3.50s" d="M373.9 213.4L350 203H320"/>
+      <path class="w" pathLength="1" style="animation-delay:4.00s" d="M456.4 254.6L500 269H540"/>
+    </g>
+    <g fill="#ffb35c" stroke="#15173a" stroke-width="1.2">
+      <circle class="pop" style="animation-delay:1.85s" cx="439.2" cy="66.9" r="3"/>
+      <circle class="pop" style="animation-delay:2.35s" cx="378.5" cy="130.9" r="3"/>
+      <circle class="pop" style="animation-delay:2.85s" cx="453.8" cy="203.8" r="3"/>
+      <circle class="pop" style="animation-delay:3.35s" cx="373.9" cy="213.4" r="3"/>
+      <circle class="pop" style="animation-delay:3.85s" cx="456.4" cy="254.6" r="3"/>
+    </g>
+    <g>
+      <text class="key fade" style="animation-delay:2.30s" x="550" y="64">based</text>
+      <text class="fade" style="animation-delay:2.40s" x="550" y="85">Islamabad, PK</text>
+      <text class="key fade" style="animation-delay:2.80s" x="310" y="117" text-anchor="end">role</text>
+      <text class="fade" style="animation-delay:2.90s" x="310" y="138" text-anchor="end">Senior AI Engineer at Wispa Digital</text>
+      <text class="key fade" style="animation-delay:3.30s" x="550" y="197">stack</text>
+      <text class="fade" style="animation-delay:3.40s" x="550" y="218">LangGraph, LangChain, OpenAI,</text>
+      <text class="fade" style="animation-delay:3.46s" x="550" y="237">pgvector, Langfuse</text>
+      <text class="key fade" style="animation-delay:3.80s" x="310" y="208" text-anchor="end">builds</text>
+      <text class="fade" style="animation-delay:3.90s" x="310" y="229" text-anchor="end">competitor research agents</text>
+      <text class="fade" style="animation-delay:3.96s" x="310" y="248" text-anchor="end">SEO analysis pipelines</text>
+      <text class="fade" style="animation-delay:4.02s" x="310" y="267" text-anchor="end">brand-voice content workflows</text>
+      <text class="fade" style="animation-delay:4.08s" x="310" y="286" text-anchor="end">marketing idea generators</text>
+      <text class="key fade" style="animation-delay:4.30s" x="550" y="274">ships</text>
+      <text class="fade" style="animation-delay:4.40s" x="550" y="295">AI features into production apps</text>
+    </g>
+  </g>
+</svg>

@@ -6,7 +6,14 @@
     .w { animation: draw 1.1s ease-out backwards; }
     .fade { animation: appear .7s ease-out backwards; }
     .d { transform-box: fill-box; transform-origin: center; }
-    .g { animation: glint .5s ease-out backwards; }
+    .r0 { --h1: #ff6f9f; --k1: #ffd0e0; --h2: #a08bff; --k2: #ddd3ff; --h3: #5fe0c0; --k3: #c9f7ea; }
+    .r1 { --h1: #a08bff; --k1: #ddd3ff; --h2: #5fe0c0; --k2: #c9f7ea; --h3: #ff6f9f; --k3: #ffd0e0; }
+    .r2 { --h1: #5fe0c0; --k1: #c9f7ea; --h2: #ff6f9f; --k2: #ffd0e0; --h3: #a08bff; --k3: #ddd3ff; }
+    .r3 { --h1: #ff6f9f; --k1: #ffd0e0; --h2: #a08bff; --k2: #ddd3ff; --h3: #5fe0c0; --k3: #c9f7ea; }
+    .r4 { --h1: #a08bff; --k1: #ddd3ff; --h2: #5fe0c0; --k2: #c9f7ea; --h3: #ff6f9f; --k3: #ffd0e0; }
+    @keyframes core { 0% { fill: var(--k1); transform: scale(1.9); } 2.5% { fill: var(--k1); transform: none; } 24.9% { fill: var(--k1); transform: none; } 25% { fill: var(--k2); transform: scale(1.9); } 27.5% { fill: var(--k2); transform: none; } 49.9% { fill: var(--k2); transform: none; } 50% { fill: var(--k3); transform: scale(1.9); } 52.5% { fill: var(--k3); transform: none; } 74.9% { fill: var(--k3); transform: none; } 75% { fill: #fff8ea; transform: scale(1.9); } 77.5% { fill: #fff8ea; transform: none; } 99.9% { fill: #fff8ea; transform: none; } 100% { fill: #fff8ea; transform: none; } }
+    @keyframes halo { 0% { fill: var(--h1); transform: scale(1.7); } 2.5% { fill: var(--h1); transform: none; } 24.9% { fill: var(--h1); transform: none; } 25% { fill: var(--h2); transform: scale(1.7); } 27.5% { fill: var(--h2); transform: none; } 49.9% { fill: var(--h2); transform: none; } 50% { fill: var(--h3); transform: scale(1.7); } 52.5% { fill: var(--h3); transform: none; } 74.9% { fill: var(--h3); transform: none; } 75% { fill: #ffc98f; transform: scale(1.7); } 77.5% { fill: #ffc98f; transform: none; } 99.9% { fill: #ffc98f; transform: none; } 100% { fill: #ffc98f; transform: none; } }
+    @keyframes tint { 0% { fill: var(--h1); } 3.5% { fill: var(--k1); } 24.9% { fill: var(--k1); } 25% { fill: var(--h2); } 28.5% { fill: var(--k2); } 49.9% { fill: var(--k2); } 50% { fill: var(--h3); } 53.5% { fill: var(--k3); } 74.9% { fill: var(--k3); } 75% { fill: #ffc98f; } 78.5% { fill: #dcd6ee; } 99.9% { fill: #dcd6ee; } 100% { fill: #dcd6ee; } }
     .p { stroke-dasharray: .035 1.3; stroke-dashoffset: .035; animation: run 11s linear infinite; }
     @keyframes draw { from { stroke-dasharray: 1.02 1.02; stroke-dashoffset: 1.02; opacity: 0; } 3% { opacity: 1; } to { stroke-dasharray: 1.02 1.02; stroke-dashoffset: 0; } }
     @keyframes appear { from { opacity: 0; } }
@@ -116,127 +123,127 @@
       <path class="p" pathLength="1" style="animation-delay:10.6s;animation-direction:normal" d="M-20 335Q430.0 362.0 880 341"/>
     </g>
     <g fill="#ffc98f" opacity=".5" filter="url(#soft)">
-      <circle class="d g" style="animation-delay:0.33s" cx="86.1" cy="35.2" r="8"/>
-      <circle class="d g" style="animation-delay:0.46s" cx="188.7" cy="40.8" r="8"/>
-      <circle class="d g" style="animation-delay:0.60s" cx="304.4" cy="45.2" r="8"/>
-      <circle class="d g" style="animation-delay:0.74s" cx="424.4" cy="47.9" r="8"/>
-      <circle class="d g" style="animation-delay:0.86s" cx="518.3" cy="48.6" r="8"/>
-      <circle class="d g" style="animation-delay:0.95s" cx="594.8" cy="48.3" r="8"/>
-      <circle class="d g" style="animation-delay:1.06s" cx="684.3" cy="46.9" r="8"/>
-      <circle class="d g" style="animation-delay:1.17s" cx="773.9" cy="44.4" r="8"/>
-      <circle class="d g" style="animation-delay:0.52s" cx="94.8" cy="120.8" r="8"/>
-      <circle class="d g" style="animation-delay:0.67s" cx="215.2" cy="124.7" r="8"/>
-      <circle class="d g" style="animation-delay:0.80s" cx="327.0" cy="126.3" r="8"/>
-      <circle class="d g" style="animation-delay:0.92s" cx="425.6" cy="126.0" r="8"/>
-      <circle class="d g" style="animation-delay:1.06s" cx="533.0" cy="124.0" r="8"/>
-      <circle class="d g" style="animation-delay:1.21s" cx="657.8" cy="119.4" r="8"/>
-      <circle class="d g" style="animation-delay:1.35s" cx="773.9" cy="112.8" r="8"/>
-      <circle class="d g" style="animation-delay:0.69s" cx="90.4" cy="188.6" r="8"/>
-      <circle class="d g" style="animation-delay:0.82s" cx="190.6" cy="193.2" r="8"/>
-      <circle class="d g" style="animation-delay:0.97s" cx="312.4" cy="197.1" r="8"/>
-      <circle class="d g" style="animation-delay:1.09s" cx="412.6" cy="198.8" r="8"/>
-      <circle class="d g" style="animation-delay:1.18s" cx="490.9" cy="199.3" r="8"/>
-      <circle class="d g" style="animation-delay:1.32s" cx="599.8" cy="198.7" r="8"/>
-      <circle class="d g" style="animation-delay:1.45s" cx="704.2" cy="196.6" r="8"/>
-      <circle class="d g" style="animation-delay:1.54s" cx="778.2" cy="194.3" r="8"/>
-      <circle class="d g" style="animation-delay:0.87s" cx="90.4" cy="272.2" r="8"/>
-      <circle class="d g" style="animation-delay:1.01s" cx="202.2" cy="275.7" r="8"/>
-      <circle class="d g" style="animation-delay:1.16s" cx="327.0" cy="277.4" r="8"/>
-      <circle class="d g" style="animation-delay:1.31s" cx="447.4" cy="276.8" r="8"/>
-      <circle class="d g" style="animation-delay:1.43s" cx="546.1" cy="274.7" r="8"/>
-      <circle class="d g" style="animation-delay:1.55s" cx="640.4" cy="271.4" r="8"/>
-      <circle class="d g" style="animation-delay:1.69s" cx="756.5" cy="265.5" r="8"/>
-      <circle class="d g" style="animation-delay:1.03s" cx="73.0" cy="340.1" r="8"/>
-      <circle class="d g" style="animation-delay:1.12s" cx="144.9" cy="343.3" r="8"/>
-      <circle class="d g" style="animation-delay:1.24s" cx="242.8" cy="346.7" r="8"/>
-      <circle class="d g" style="animation-delay:1.34s" cx="323.4" cy="348.6" r="8"/>
-      <circle class="d g" style="animation-delay:1.44s" cx="403.9" cy="349.8" r="8"/>
-      <circle class="d g" style="animation-delay:1.55s" cx="497.5" cy="350.2" r="8"/>
-      <circle class="d g" style="animation-delay:1.69s" cx="612.8" cy="349.2" r="8"/>
-      <circle class="d g" style="animation-delay:1.83s" cx="723.8" cy="346.8" r="8"/>
-      <circle class="d g" style="animation-delay:1.91s" cx="786.9" cy="344.8" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.33s backwards,halo 44s linear 3.65s infinite" cx="86.1" cy="35.2" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.46s backwards,halo 44s linear 4.19s infinite" cx="188.7" cy="40.8" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.60s backwards,halo 44s linear 4.81s infinite" cx="304.4" cy="45.2" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.74s backwards,halo 44s linear 5.45s infinite" cx="424.4" cy="47.9" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.86s backwards,halo 44s linear 5.94s infinite" cx="518.3" cy="48.6" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.95s backwards,halo 44s linear 6.35s infinite" cx="594.8" cy="48.3" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 1.06s backwards,halo 44s linear 6.83s infinite" cx="684.3" cy="46.9" r="8"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 1.17s backwards,halo 44s linear 7.30s infinite" cx="773.9" cy="44.4" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.52s backwards,halo 44s linear 15.21s infinite" cx="94.8" cy="120.8" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.67s backwards,halo 44s linear 14.57s infinite" cx="215.2" cy="124.7" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.80s backwards,halo 44s linear 13.97s infinite" cx="327.0" cy="126.3" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.92s backwards,halo 44s linear 13.45s infinite" cx="425.6" cy="126.0" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.06s backwards,halo 44s linear 12.88s infinite" cx="533.0" cy="124.0" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.21s backwards,halo 44s linear 12.21s infinite" cx="657.8" cy="119.4" r="8"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.35s backwards,halo 44s linear 11.60s infinite" cx="773.9" cy="112.8" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.69s backwards,halo 44s linear 7.47s infinite" cx="90.4" cy="188.6" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.82s backwards,halo 44s linear 8.00s infinite" cx="190.6" cy="193.2" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.97s backwards,halo 44s linear 8.65s infinite" cx="312.4" cy="197.1" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.09s backwards,halo 44s linear 9.18s infinite" cx="412.6" cy="198.8" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.18s backwards,halo 44s linear 9.60s infinite" cx="490.9" cy="199.3" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.32s backwards,halo 44s linear 10.18s infinite" cx="599.8" cy="198.7" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.45s backwards,halo 44s linear 10.73s infinite" cx="704.2" cy="196.6" r="8"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.54s backwards,halo 44s linear 11.13s infinite" cx="778.2" cy="194.3" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 0.87s backwards,halo 44s linear 19.03s infinite" cx="90.4" cy="272.2" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.01s backwards,halo 44s linear 18.44s infinite" cx="202.2" cy="275.7" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.16s backwards,halo 44s linear 17.77s infinite" cx="327.0" cy="277.4" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.31s backwards,halo 44s linear 17.13s infinite" cx="447.4" cy="276.8" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.43s backwards,halo 44s linear 16.61s infinite" cx="546.1" cy="274.7" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.55s backwards,halo 44s linear 16.11s infinite" cx="640.4" cy="271.4" r="8"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.69s backwards,halo 44s linear 15.49s infinite" cx="756.5" cy="265.5" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.03s backwards,halo 44s linear 11.18s infinite" cx="73.0" cy="340.1" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.12s backwards,halo 44s linear 11.56s infinite" cx="144.9" cy="343.3" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.24s backwards,halo 44s linear 12.08s infinite" cx="242.8" cy="346.7" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.34s backwards,halo 44s linear 12.51s infinite" cx="323.4" cy="348.6" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.44s backwards,halo 44s linear 12.94s infinite" cx="403.9" cy="349.8" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.55s backwards,halo 44s linear 13.43s infinite" cx="497.5" cy="350.2" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.69s backwards,halo 44s linear 14.05s infinite" cx="612.8" cy="349.2" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.83s backwards,halo 44s linear 14.64s infinite" cx="723.8" cy="346.8" r="8"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.91s backwards,halo 44s linear 14.97s infinite" cx="786.9" cy="344.8" r="8"/>
     </g>
     <g fill="#fff8ea">
-      <circle class="d g" style="animation-delay:0.33s" cx="86.1" cy="35.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.46s" cx="188.7" cy="40.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.60s" cx="304.4" cy="45.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.74s" cx="424.4" cy="47.9" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.86s" cx="518.3" cy="48.6" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.95s" cx="594.8" cy="48.3" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.06s" cx="684.3" cy="46.9" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.17s" cx="773.9" cy="44.4" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.52s" cx="94.8" cy="120.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.67s" cx="215.2" cy="124.7" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.80s" cx="327.0" cy="126.3" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.92s" cx="425.6" cy="126.0" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.06s" cx="533.0" cy="124.0" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.21s" cx="657.8" cy="119.4" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.35s" cx="773.9" cy="112.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.69s" cx="90.4" cy="188.6" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.82s" cx="190.6" cy="193.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.97s" cx="312.4" cy="197.1" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.09s" cx="412.6" cy="198.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.18s" cx="490.9" cy="199.3" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.32s" cx="599.8" cy="198.7" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.45s" cx="704.2" cy="196.6" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.54s" cx="778.2" cy="194.3" r="3.6"/>
-      <circle class="d g" style="animation-delay:0.87s" cx="90.4" cy="272.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.01s" cx="202.2" cy="275.7" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.16s" cx="327.0" cy="277.4" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.31s" cx="447.4" cy="276.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.43s" cx="546.1" cy="274.7" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.55s" cx="640.4" cy="271.4" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.69s" cx="756.5" cy="265.5" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.03s" cx="73.0" cy="340.1" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.12s" cx="144.9" cy="343.3" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.24s" cx="242.8" cy="346.7" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.34s" cx="323.4" cy="348.6" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.44s" cx="403.9" cy="349.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.55s" cx="497.5" cy="350.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.69s" cx="612.8" cy="349.2" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.83s" cx="723.8" cy="346.8" r="3.6"/>
-      <circle class="d g" style="animation-delay:1.91s" cx="786.9" cy="344.8" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.33s backwards,core 44s linear 3.65s infinite" cx="86.1" cy="35.2" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.46s backwards,core 44s linear 4.19s infinite" cx="188.7" cy="40.8" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.60s backwards,core 44s linear 4.81s infinite" cx="304.4" cy="45.2" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.74s backwards,core 44s linear 5.45s infinite" cx="424.4" cy="47.9" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.86s backwards,core 44s linear 5.94s infinite" cx="518.3" cy="48.6" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 0.95s backwards,core 44s linear 6.35s infinite" cx="594.8" cy="48.3" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 1.06s backwards,core 44s linear 6.83s infinite" cx="684.3" cy="46.9" r="3.6"/>
+      <circle class="d r0" style="animation:glint .5s ease-out 1.17s backwards,core 44s linear 7.30s infinite" cx="773.9" cy="44.4" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.52s backwards,core 44s linear 15.21s infinite" cx="94.8" cy="120.8" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.67s backwards,core 44s linear 14.57s infinite" cx="215.2" cy="124.7" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.80s backwards,core 44s linear 13.97s infinite" cx="327.0" cy="126.3" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 0.92s backwards,core 44s linear 13.45s infinite" cx="425.6" cy="126.0" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.06s backwards,core 44s linear 12.88s infinite" cx="533.0" cy="124.0" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.21s backwards,core 44s linear 12.21s infinite" cx="657.8" cy="119.4" r="3.6"/>
+      <circle class="d r1" style="animation:glint .5s ease-out 1.35s backwards,core 44s linear 11.60s infinite" cx="773.9" cy="112.8" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.69s backwards,core 44s linear 7.47s infinite" cx="90.4" cy="188.6" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.82s backwards,core 44s linear 8.00s infinite" cx="190.6" cy="193.2" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 0.97s backwards,core 44s linear 8.65s infinite" cx="312.4" cy="197.1" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.09s backwards,core 44s linear 9.18s infinite" cx="412.6" cy="198.8" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.18s backwards,core 44s linear 9.60s infinite" cx="490.9" cy="199.3" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.32s backwards,core 44s linear 10.18s infinite" cx="599.8" cy="198.7" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.45s backwards,core 44s linear 10.73s infinite" cx="704.2" cy="196.6" r="3.6"/>
+      <circle class="d r2" style="animation:glint .5s ease-out 1.54s backwards,core 44s linear 11.13s infinite" cx="778.2" cy="194.3" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 0.87s backwards,core 44s linear 19.03s infinite" cx="90.4" cy="272.2" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.01s backwards,core 44s linear 18.44s infinite" cx="202.2" cy="275.7" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.16s backwards,core 44s linear 17.77s infinite" cx="327.0" cy="277.4" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.31s backwards,core 44s linear 17.13s infinite" cx="447.4" cy="276.8" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.43s backwards,core 44s linear 16.61s infinite" cx="546.1" cy="274.7" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.55s backwards,core 44s linear 16.11s infinite" cx="640.4" cy="271.4" r="3.6"/>
+      <circle class="d r3" style="animation:glint .5s ease-out 1.69s backwards,core 44s linear 15.49s infinite" cx="756.5" cy="265.5" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.03s backwards,core 44s linear 11.18s infinite" cx="73.0" cy="340.1" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.12s backwards,core 44s linear 11.56s infinite" cx="144.9" cy="343.3" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.24s backwards,core 44s linear 12.08s infinite" cx="242.8" cy="346.7" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.34s backwards,core 44s linear 12.51s infinite" cx="323.4" cy="348.6" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.44s backwards,core 44s linear 12.94s infinite" cx="403.9" cy="349.8" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.55s backwards,core 44s linear 13.43s infinite" cx="497.5" cy="350.2" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.69s backwards,core 44s linear 14.05s infinite" cx="612.8" cy="349.2" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.83s backwards,core 44s linear 14.64s infinite" cx="723.8" cy="346.8" r="3.6"/>
+      <circle class="d r4" style="animation:glint .5s ease-out 1.91s backwards,core 44s linear 14.97s infinite" cx="786.9" cy="344.8" r="3.6"/>
     </g>
     <g>
-      <text class="fade" style="animation-delay:0.53s" x="86.1" y="63.2">Python</text>
-      <text class="fade" style="animation-delay:0.66s" x="188.7" y="86.8">LangGraph</text>
-      <text class="fade" style="animation-delay:0.80s" x="304.4" y="73.2">LangChain</text>
-      <text class="fade" style="animation-delay:0.94s" x="424.4" y="93.9">LlamaIndex</text>
-      <text class="fade" style="animation-delay:1.06s" x="518.3" y="76.6">MCP</text>
-      <text class="fade" style="animation-delay:1.15s" x="594.8" y="96.3">OpenAI</text>
-      <text class="fade" style="animation-delay:1.26s" x="684.3" y="74.9">Claude</text>
-      <text class="fade" style="animation-delay:1.37s" x="773.9" y="92.4">Gemini</text>
-      <text class="fade" style="animation-delay:0.72s" x="94.8" y="164.8">pgvector</text>
-      <text class="fade" style="animation-delay:0.87s" x="215.2" y="150.7">Pinecone</text>
-      <text class="fade" style="animation-delay:1.00s" x="327.0" y="170.3">Chroma</text>
-      <text class="fade" style="animation-delay:1.12s" x="425.6" y="154.0">FAISS</text>
-      <text class="fade" style="animation-delay:1.26s" x="533.0" y="168.0">Langfuse</text>
-      <text class="fade" style="animation-delay:1.41s" x="657.8" y="143.4">LangSmith</text>
-      <text class="fade" style="animation-delay:1.55s" x="773.9" y="156.8">MLflow</text>
-      <text class="fade" style="animation-delay:0.89s" x="90.4" y="214.6">PyTorch</text>
-      <text class="fade" style="animation-delay:1.02s" x="190.6" y="239.2">TensorFlow</text>
-      <text class="fade" style="animation-delay:1.17s" x="312.4" y="221.1">scikit-learn</text>
-      <text class="fade" style="animation-delay:1.29s" x="412.6" y="244.8">Keras</text>
-      <text class="fade" style="animation-delay:1.38s" x="490.9" y="227.3">XGBoost</text>
-      <text class="fade" style="animation-delay:1.52s" x="599.8" y="242.7">Hugging Face</text>
-      <text class="fade" style="animation-delay:1.65s" x="704.2" y="224.6">pandas</text>
-      <text class="fade" style="animation-delay:1.74s" x="778.2" y="238.3">NumPy</text>
-      <text class="fade" style="animation-delay:1.07s" x="90.4" y="316.2">FastAPI</text>
-      <text class="fade" style="animation-delay:1.21s" x="202.2" y="303.7">Pydantic</text>
-      <text class="fade" style="animation-delay:1.36s" x="327.0" y="321.4">PostgreSQL</text>
-      <text class="fade" style="animation-delay:1.51s" x="447.4" y="302.8">MongoDB</text>
-      <text class="fade" style="animation-delay:1.63s" x="546.1" y="320.7">Redis</text>
-      <text class="fade" style="animation-delay:1.75s" x="640.4" y="295.4">Docker</text>
-      <text class="fade" style="animation-delay:1.89s" x="756.5" y="311.5">Kubernetes</text>
-      <text class="fade" style="animation-delay:1.23s" x="73.0" y="364.1">AWS</text>
-      <text class="fade" style="animation-delay:1.32s" x="144.9" y="387.3">Bedrock</text>
-      <text class="fade" style="animation-delay:1.44s" x="242.8" y="370.7">SageMaker</text>
-      <text class="fade" style="animation-delay:1.54s" x="323.4" y="396.6">GCP</text>
-      <text class="fade" style="animation-delay:1.64s" x="403.9" y="377.8">Vertex AI</text>
-      <text class="fade" style="animation-delay:1.75s" x="497.5" y="396.2">Oracle</text>
-      <text class="fade" style="animation-delay:1.89s" x="612.8" y="373.2">GitHub Actions</text>
-      <text class="fade" style="animation-delay:2.03s" x="723.8" y="390.8">Linux</text>
-      <text class="fade" style="animation-delay:2.11s" x="786.9" y="368.8">Git</text>
+      <text class="r0" style="animation:appear .7s ease-out 0.53s backwards,tint 44s linear 3.65s infinite" x="86.1" y="63.2">Python</text>
+      <text class="r0" style="animation:appear .7s ease-out 0.66s backwards,tint 44s linear 4.19s infinite" x="188.7" y="86.8">LangGraph</text>
+      <text class="r0" style="animation:appear .7s ease-out 0.80s backwards,tint 44s linear 4.81s infinite" x="304.4" y="73.2">LangChain</text>
+      <text class="r0" style="animation:appear .7s ease-out 0.94s backwards,tint 44s linear 5.45s infinite" x="424.4" y="93.9">LlamaIndex</text>
+      <text class="r0" style="animation:appear .7s ease-out 1.06s backwards,tint 44s linear 5.94s infinite" x="518.3" y="76.6">MCP</text>
+      <text class="r0" style="animation:appear .7s ease-out 1.15s backwards,tint 44s linear 6.35s infinite" x="594.8" y="96.3">OpenAI</text>
+      <text class="r0" style="animation:appear .7s ease-out 1.26s backwards,tint 44s linear 6.83s infinite" x="684.3" y="74.9">Claude</text>
+      <text class="r0" style="animation:appear .7s ease-out 1.37s backwards,tint 44s linear 7.30s infinite" x="773.9" y="92.4">Gemini</text>
+      <text class="r1" style="animation:appear .7s ease-out 0.72s backwards,tint 44s linear 15.21s infinite" x="94.8" y="164.8">pgvector</text>
+      <text class="r1" style="animation:appear .7s ease-out 0.87s backwards,tint 44s linear 14.57s infinite" x="215.2" y="150.7">Pinecone</text>
+      <text class="r1" style="animation:appear .7s ease-out 1.00s backwards,tint 44s linear 13.97s infinite" x="327.0" y="170.3">Chroma</text>
+      <text class="r1" style="animation:appear .7s ease-out 1.12s backwards,tint 44s linear 13.45s infinite" x="425.6" y="154.0">FAISS</text>
+      <text class="r1" style="animation:appear .7s ease-out 1.26s backwards,tint 44s linear 12.88s infinite" x="533.0" y="168.0">Langfuse</text>
+      <text class="r1" style="animation:appear .7s ease-out 1.41s backwards,tint 44s linear 12.21s infinite" x="657.8" y="143.4">LangSmith</text>
+      <text class="r1" style="animation:appear .7s ease-out 1.55s backwards,tint 44s linear 11.60s infinite" x="773.9" y="156.8">MLflow</text>
+      <text class="r2" style="animation:appear .7s ease-out 0.89s backwards,tint 44s linear 7.47s infinite" x="90.4" y="214.6">PyTorch</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.02s backwards,tint 44s linear 8.00s infinite" x="190.6" y="239.2">TensorFlow</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.17s backwards,tint 44s linear 8.65s infinite" x="312.4" y="221.1">scikit-learn</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.29s backwards,tint 44s linear 9.18s infinite" x="412.6" y="244.8">Keras</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.38s backwards,tint 44s linear 9.60s infinite" x="490.9" y="227.3">XGBoost</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.52s backwards,tint 44s linear 10.18s infinite" x="599.8" y="242.7">Hugging Face</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.65s backwards,tint 44s linear 10.73s infinite" x="704.2" y="224.6">pandas</text>
+      <text class="r2" style="animation:appear .7s ease-out 1.74s backwards,tint 44s linear 11.13s infinite" x="778.2" y="238.3">NumPy</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.07s backwards,tint 44s linear 19.03s infinite" x="90.4" y="316.2">FastAPI</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.21s backwards,tint 44s linear 18.44s infinite" x="202.2" y="303.7">Pydantic</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.36s backwards,tint 44s linear 17.77s infinite" x="327.0" y="321.4">PostgreSQL</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.51s backwards,tint 44s linear 17.13s infinite" x="447.4" y="302.8">MongoDB</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.63s backwards,tint 44s linear 16.61s infinite" x="546.1" y="320.7">Redis</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.75s backwards,tint 44s linear 16.11s infinite" x="640.4" y="295.4">Docker</text>
+      <text class="r3" style="animation:appear .7s ease-out 1.89s backwards,tint 44s linear 15.49s infinite" x="756.5" y="311.5">Kubernetes</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.23s backwards,tint 44s linear 11.18s infinite" x="73.0" y="364.1">AWS</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.32s backwards,tint 44s linear 11.56s infinite" x="144.9" y="387.3">Bedrock</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.44s backwards,tint 44s linear 12.08s infinite" x="242.8" y="370.7">SageMaker</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.54s backwards,tint 44s linear 12.51s infinite" x="323.4" y="396.6">GCP</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.64s backwards,tint 44s linear 12.94s infinite" x="403.9" y="377.8">Vertex AI</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.75s backwards,tint 44s linear 13.43s infinite" x="497.5" y="396.2">Oracle</text>
+      <text class="r4" style="animation:appear .7s ease-out 1.89s backwards,tint 44s linear 14.05s infinite" x="612.8" y="373.2">GitHub Actions</text>
+      <text class="r4" style="animation:appear .7s ease-out 2.03s backwards,tint 44s linear 14.64s infinite" x="723.8" y="390.8">Linux</text>
+      <text class="r4" style="animation:appear .7s ease-out 2.11s backwards,tint 44s linear 14.97s infinite" x="786.9" y="368.8">Git</text>
     </g>
   </g>
 </svg>
